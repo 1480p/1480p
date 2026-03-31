@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/oGZpUQp.gif" width="300">
+  <img src="https://i.imgur.com/oGZpUQp.gif" width="500">
 </p>
 <p align="center">
 
@@ -15,4 +15,4 @@
   </a>
 </p>
 
-$${\textit{\color{#eca56a}now you\ got \color{#546eaa}mee \color{#eca56a}where \color{#546eaa}you \color{#eca56a}want\color{#546eaa}.}}$$
+$${\textit{\color{#eca56a}now you\ got \color{#546eaa}me \color{#eca56a}where \color{#546eaa}you \color{#eca56a}want\color{#546eaa}.}}$$
